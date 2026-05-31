@@ -1,0 +1,9 @@
+{
+  "name": "string-utils",
+  "version": "1.0.0",
+  "description": "Lightweight string manipulation utilities",
+  "main": "src/index.js",
+  "keywords": ["string", "utils", "utilities"],
+  "author": "playfartchamp",
+  "license": "Apache-2.0"
+}
